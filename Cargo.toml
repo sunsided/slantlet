@@ -30,7 +30,7 @@ wgpu = ["dep:wgpu", "dep:pollster", "dep:bytemuck"]
 bytemuck = { version = "1.21", optional = true }
 pollster = { version = "0.4", optional = true }
 rayon = { version = "1.10", optional = true }
-wgpu = { version = "30", optional = true }
+wgpu = { version = "31", optional = true }
 
 [dev-dependencies]
 criterion = { version = "0.8", default-features = false, features = ["cargo_bench_support"] }
